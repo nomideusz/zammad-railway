@@ -222,7 +222,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "redis:8.12.1-alpine"
+        "image": "redis:8.12.2-alpine"
       },
       "variables": {
         "REDIS_PASSWORD": {
